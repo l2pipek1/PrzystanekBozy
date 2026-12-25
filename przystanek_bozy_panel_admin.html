@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#142238">
+<meta name="description" content="Przystanek Boży — miejsce modlitwy, nadziei i wspólnoty. Nie jesteś sam. Ktoś modli się za Ciebie.">
+<title>Przystanek Boży — Nie jesteś sam</title>
+<style>
+:root{--navy:#142238;--navy2:#203650;--gold:#c5a36a;--cream:#f5f0e6;--paper:#fffdf8;--ink:#243244;--muted:#697586;--line:#e6ddce}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+button,textarea{font:inherit}
+header{position:sticky;top:0;z-index:10;background:#142238f5;color:#fff;backdrop-filter:blur(10px);border-bottom:1px solid #ffffff18}
+.navwrap{max-width:1080px;margin:auto;padding:13px 18px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;font-size:15px;letter-spacing:2px;white-space:nowrap}
+.brandmark{color:var(--gold);font-size:29px}
+nav{display:flex;gap:5px;overflow-x:auto}
+nav button{background:transparent;color:#e9e2d5;border:0;border-radius:20px;padding:9px 12px;font:13px Arial;white-space:nowrap}
+nav button.active,nav button:hover{background:#ffffff18;color:#fff}
+main{max-width:1080px;margin:auto;padding:26px 18px 60px}
+.hero{min-height:390px;border-radius:22px;padding:clamp(28px,6vw,64px);display:flex;flex-direction:column;justify-content:center;color:#fff;background:linear-gradient(90deg,#0d1b2ddd,#172c45aa),url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1800&q=85") center/cover;box-shadow:0 16px 38px #14223825}
+.kicker{font:11px Arial;letter-spacing:3px;text-transform:uppercase;color:#e2c891}
+h1{font-size:clamp(40px,7vw,68px);font-weight:normal;line-height:1.04;margin:17px 0}
+.hero p{font:16px/1.7 Arial;max-width:570px;color:#f2eee7}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.btn{border:0;border-radius:8px;padding:13px 18px;background:var(--gold);color:#142238;font:bold 13px Arial;cursor:pointer}
+.btn.alt{background:transparent;border:1px solid #d6c49f;color:#fff}
+.btn.pale{background:#eee5d5;color:#27374a}
+.section{display:none}.section.active{display:block}
+.heading{margin:32px 0 16px}.heading small{font:11px Arial;letter-spacing:2px;color:#9a7844;text-transform:uppercase}
+.heading h2{font-size:clamp(27px,4vw,36px);font-weight:normal;margin:7px 0}
+.heading p{font:14px/1.65 Arial;color:var(--muted);max-width:700px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:20px;box-shadow:0 5px 18px #17263809}
+.card h3{font-weight:normal;font-size:21px;margin:9px 0}
+.card p{font:14px/1.7 Arial;color:#526071}
+.tag{display:inline-block;background:#f1e8d8;color:#80643a;border-radius:20px;padding:5px 9px;font:10px Arial;letter-spacing:1px}
+.verse{background:#eee6d8;border-left:3px solid var(--gold);padding:18px 20px;font-size:21px;line-height:1.5;margin:16px 0}
+.callout{background:var(--navy);color:#fff;border-radius:16px;padding:24px}
+.callout h2{font-weight:normal;color:#e4c78f;margin-top:0}
+.callout p{font:14px/1.7 Arial;color:#e8e4dc}
+.notice{background:#f3ead9;border:1px solid #e6d7b8;border-radius:10px;padding:13px;font:12px/1.6 Arial;color:#67583e}
+.form{display:grid;gap:12px}
+textarea{width:100%;min-height:115px;border:1px solid #d9d0c1;border-radius:9px;padding:12px;background:white;color:var(--ink);font:14px/1.5 Arial}
+footer{background:var(--navy);color:#e4dfd5;text-align:center;padding:27px 18px;font:12px/1.8 Arial}
+footer strong{color:var(--gold);letter-spacing:2px}
+.small{font:12px/1.6 Arial;color:var(--muted)}
+@media(max-width:720px){.navwrap{align-items:flex-start;flex-direction:column}.grid{grid-template-columns:1fr}.hero{min-height:370px;padding:30px 24px}main{padding:16px 13px 45px}nav{width:100%}}
+
+input:focus,textarea:focus,select:focus{outline:2px solid #c5a36a;outline-offset:1px}
+button:disabled{opacity:.55;cursor:wait}
+#liveHeroTitle{white-space:pre-line}.admin-panel{display:grid;gap:14px}.admin-panel input,.admin-panel textarea{width:100%;padding:11px;border:1px solid #d9d0c1;border-radius:8px;font:14px Arial}.admin-panel label{display:grid;gap:6px;font:13px Arial;color:#435064}.admin-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.admin-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}.admin-item p{white-space:pre-wrap;overflow-wrap:anywhere}.status-pill{display:inline-block;padding:5px 9px;border-radius:20px;background:#eee5d5;font:11px Arial}.admin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}@media(max-width:600px){.admin-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="navwrap">
+ <div class="brand"><span class="brandmark">✝</span><span>PRZYSTANEK BOŻY</span></div>
+ <nav id="nav">
+  <button class="active" data-page="home">Start</button>
+  <button data-page="intentions">Intencje</button>
+  <button data-page="word">Słowo Boże</button>
+  <button data-page="prayers">Modlitewnik</button>
+  <button data-page="about">O projekcie</button>
+ </nav>
+</div></header>
+<main>
+<section id="home" class="section active">
+ <div class="hero">
+  <span class="kicker">Miejsce modlitwy · Nadziei · Wspólnoty</span>
+  <h1 id="liveHeroTitle">Nie jesteś sam.<br>Pomódlmy się razem.</h1>
+  <p id="liveHeroText">Każdy z nas niesie coś, czego inni nie widzą. Tutaj możesz zatrzymać się na chwilę, powierzyć Bogu swoje sprawy i pamiętać w modlitwie o drugim człowieku.</p>
+  <div class="actions">
+   <button class="btn" onclick="showPage('intentions')">Powierz intencję</button>
+   <button class="btn alt" onclick="showPage('word')">Zatrzymaj się przy Słowie</button>
+  </div>
+ </div>
+ <div id="liveAnnouncement" class="notice" style="display:none;margin-top:14px"></div>
+ <div class="heading"><small>Chwila zatrzymania</small><h2>Nie musisz wszystkiego dźwigać sam.</h2><p>Przystanek Boży powstał po to, aby przypominać, że modlitwa może łączyć ludzi — także tych, którzy nigdy się nie spotkali.</p></div>
+ <div class="callout"><h2>„Przyjdźcie do Mnie wszyscy, którzy utrudzeni i obciążeni jesteście, a Ja was pokrzepię”.</h2><p>Mt 11,28</p><p>Jezus nie obiecuje życia bez trudności. Zaprasza jednak, abyśmy nie przeżywali ich samotnie.</p></div>
+ <div class="heading"><small>Dołącz do nas</small><h2>Jeden mały krok</h2></div>
+ <div class="grid">
+  <article class="card"><span class="tag">MODLITWA</span><h3>Powierz swoją intencję</h3><p>Nie musisz pisać wiele. Czasem wystarczy jedno zdanie i prośba o pamięć w modlitwie.</p><button class="btn pale" onclick="showPage('intentions')">Przejdź do intencji</button></article>
+  <article class="card"><span class="tag">SŁOWO BOŻE</span><h3>Zatrzymaj się przy Ewangelii</h3><p>Znajdź kilka minut na czytanie, ciszę i osobistą refleksję.</p><button class="btn pale" onclick="showPage('word')">Czytaj rozważanie</button></article>
+  <article class="card"><span class="tag">WSPÓLNOTA</span><h3>Pomódl się za kogoś</h3><p>Wybierz jedną intencję i pamiętaj o niej dzisiaj w swojej modlitwie.</p><button class="btn pale" onclick="showPage('intentions')">Poznaj intencje</button></article>
+ </div>
+</section>
+<section id="intentions" class="section">
+ <div class="heading"><small>Wspólnota modlitwy</small><h2>Powierz nam swoją intencję</h2><p>Nie musisz przechodzić przez wszystko sam. Napisz, w jakiej sprawie potrzebujesz modlitwy. Przeczytamy Twoją wiadomość i z szacunkiem ją potraktujemy.</p></div>
+ <div class="grid">
+  <article class="card"><span class="tag">ZA RODZINĘ</span><h3>O zgodę i pojednanie</h3><p>Módlmy się za rodziny, które potrzebują rozmowy, przebaczenia i pokoju.</p></article>
+  <article class="card"><span class="tag">ZA CHORYCH</span><h3>O siłę i nadzieję</h3><p>Pamiętajmy o osobach chorych, ich bliskich i opiekunach.</p></article>
+  <article class="card"><span class="tag">O POKÓJ</span><h3>Za świat</h3><p>Powierzajmy Bogu ludzi dotkniętych wojną, przemocą i samotnością.</p></article>
+ </div>
+ <div class="heading"><small>Formularz intencji</small><h2>Twoja intencja ma znaczenie</h2><p>Pola oznaczone jako opcjonalne możesz pozostawić puste. Nie podawaj nazwisk, adresów, numerów telefonów ani szczegółów medycznych pozwalających rozpoznać konkretną osobę.</p></div>
+ <div class="card">
+  <form id="intentionForm" class="form">
+   <label for="senderName"><strong>Jak mamy Cię podpisać?</strong> <span class="small">(opcjonalnie, np. Ania, Michał lub Anonim)</span></label>
+   <input id="senderName" maxlength="40" autocomplete="nickname" placeholder="Twój podpis lub pseudonim" style="padding:12px;border:1px solid #d9d0c1;border-radius:9px;font:14px Arial">
+   <label for="category"><strong>W jakiej intencji prosisz o modlitwę?</strong></label>
+   <select id="category" required style="padding:12px;border:1px solid #d9d0c1;border-radius:9px;background:white;font:14px Arial">
+    <option value="">Wybierz kategorię</option>
+    <option>Za rodzinę</option><option>Za zdrowie</option><option>O pokój i zgodę</option><option>O pracę lub naukę</option><option>O rozeznanie i siłę</option><option>Za zmarłych</option><option>Inna intencja</option>
+   </select>
+   <label for="intentionBody"><strong>Treść intencji</strong></label>
+   <textarea id="intentionBody" minlength="5" maxlength="700" required placeholder="Napisz, o co chcesz poprosić… (5–700 znaków)"></textarea>
+   <div class="small" id="charCount">0 / 700 znaków</div>
+   <div style="border-top:1px solid var(--line);padding-top:14px">
+    <label style="display:flex;gap:10px;align-items:flex-start;font:14px/1.5 Arial">
+     <input id="publishConsent" type="checkbox" style="margin-top:3px">
+     <span><strong>Zgadzam się na anonimowe opublikowanie tej intencji na profilu Przystanku Bożego</strong> po wcześniejszej moderacji. Zgoda jest dobrowolna. Jeśli jej nie zaznaczysz, intencja pozostanie prywatnym zgłoszeniem.</span>
+    </label>
+   </div>
+   <div id="dateWrap" style="display:none">
+    <label for="publishDate"><strong>Preferowana data publikacji</strong> <span class="small">(opcjonalnie)</span></label>
+    <input id="publishDate" type="date" style="padding:12px;border:1px solid #d9d0c1;border-radius:9px;font:14px Arial">
+    <p class="small">To prośba o termin, nie automatyczna rezerwacja. Ostateczną datę ustali administrator.</p>
+   </div>
+   <label style="display:flex;gap:10px;align-items:flex-start;font:13px/1.5 Arial">
+    <input id="privacyConfirm" type="checkbox" required style="margin-top:3px">
+    <span>Rozumiem, że intencja zostanie przesłana do administratora. Nie wpisuję danych wrażliwych ani danych innych osób, które pozwalałyby je zidentyfikować.</span>
+   </label>
+   <div class="notice">Wysłanie formularza nie oznacza automatycznej publikacji. Administrator najpierw przeczyta zgłoszenie. Nie podawaj informacji, których nie chcesz przekazywać osobie prowadzącej projekt.</div>
+   <div style="position:absolute;left:-10000px" aria-hidden="true"><label>Nie wypełniaj tego pola<input id="website" tabindex="-1" autocomplete="off"></label></div>
+   <button class="btn" id="submitIntention" type="submit">Wyślij intencję</button>
+   <div id="formStatus" role="status" aria-live="polite" class="small"></div>
+  </form>
+ </div>
+</section>
+<section id="word" class="section">
+ <div class="heading"><small>Słowo Boże</small><h2>Zatrzymaj się przy Ewangelii</h2><p>Przeczytaj fragment powoli. Nie spiesz się — wybierz jedno zdanie, które zostanie z Tobą na dziś.</p></div>
+ <article class="card"><span class="tag">EWANGELIA WEDŁUG ŚWIĘTEGO MATEUSZA 11,28</span><div class="verse" id="liveVerseText">„Przyjdźcie do Mnie wszyscy, którzy utrudzeni i obciążeni jesteście, a Ja was pokrzepię”.</div><p class="small" id="liveVerseRef">Mt 11,28</p><h3>Rozważanie</h3><p>Każdy człowiek zna chwile zmęczenia. Czasem jest to zmęczenie ciała, czasem serca, a czasem ciężar spraw, o których trudno opowiedzieć innym. Jezus nie odsuwa od siebie człowieka, który przychodzi słaby. Właśnie takiego zaprasza.</p><p>Modlitwa nie musi być długa ani pięknie ułożona. Możesz po prostu powiedzieć: „Jezu, jestem. Pomóż mi”.</p><h3>Pytania do osobistej refleksji</h3><p>• Co jest dziś moim największym ciężarem?<br>• Czy potrafię powierzyć go Jezusowi?<br>• Komu mogę dziś okazać wsparcie?</p><p class="small">Cytat: Mt 11,28, Biblia Tysiąclecia. Przed dalszym publikowaniem dłuższych tekstów biblijnych sprawdzimy prawa do wybranego przekładu.</p></article>
+</section>
+<section id="prayers" class="section">
+ <div class="heading"><small>Modlitewnik</small><h2>Modlitwy na różne chwile</h2><p>Możesz modlić się własnymi słowami. Poniższe teksty są prostymi propozycjami modlitw.</p></div>
+ <div class="grid">
+  <article class="card"><span class="tag">PORANEK</span><h3>Na początek dnia</h3><p>Panie Boże, dziękuję Ci za dar nowego dnia. Prowadź moje myśli, słowa i czyny. Pomóż mi dostrzegać dobro, cierpliwie słuchać i nieść pokój spotkanym ludziom. Amen.</p></article>
+  <article class="card"><span class="tag">WIECZÓR</span><h3>Przed snem</h3><p>Boże, dziękuję Ci za wszystko, co przyniósł ten dzień. Przebacz mi moje błędy, otocz opieką moich bliskich i daj mi spokojnie odpocząć. Amen.</p></article>
+  <article class="card"><span class="tag">TRUDNE CHWILE</span><h3>O siłę i nadzieję</h3><p>Jezu, kiedy brakuje mi sił, przypomnij mi, że nie jestem sam. Daj mi cierpliwość, odwagę i ufność, by zrobić kolejny krok. Amen.</p></article>
+  <article class="card"><span class="tag">ROZEZNAWANIE</span><h3>O światło w wyborach</h3><p>Panie, pomóż mi rozpoznać dobro i podejmować decyzje w zgodzie z Ewangelią. Daj mi mądrość, pokorę i odwagę. Amen.</p></article>
+  <article class="card"><span class="tag">ZA INNYCH</span><h3>Za osoby potrzebujące</h3><p>Boże, powierzam Ci dziś tych, którzy cierpią, czują się samotni lub stracili nadzieję. Poślij im ludzi, którzy okażą dobro, i umocnij ich serca. Amen.</p></article>
+  <article class="card"><span class="tag">MARYJNA</span><h3>Pod Twoją obronę</h3><p>Pod Twoją obronę uciekamy się, Święta Boża Rodzicielko, naszymi prośbami racz nie gardzić w potrzebach naszych, ale od wszelakich złych przygód racz nas zawsze wybawiać, Panno chwalebna i błogosławiona. Amen.</p></article>
+ </div>
+</section>
+<section id="about" class="section">
+ <div class="heading"><small>Nasza misja</small><h2>O Przystanku Bożym</h2></div>
+ <div class="callout"><h2>Nie jesteś sam. Ktoś modli się za Ciebie.</h2><p>Przystanek Boży to inicjatywa ewangelizacyjna i przestrzeń wspólnej modlitwy. Chcemy przypominać o obecności Boga w codzienności, dzielić się Słowem Bożym i zachęcać do wzajemnej troski.</p><p>Nie zastępujemy parafii, sakramentów ani osobistego spotkania z drugim człowiekiem. Chcemy być małym przystankiem, który pomaga skierować serce ku Chrystusowi.</p></div>
+ <div class="heading"><small>Nasze wartości</small><h2>Modlitwa. Szacunek. Nadzieja.</h2></div>
+ <div class="grid">
+  <article class="card"><h3>Modlitwa</h3><p>Pamiętamy o intencjach innych i uczymy się dostrzegać ich potrzeby.</p></article>
+  <article class="card"><h3>Szacunek</h3><p>Każdy człowiek zasługuje na życzliwość, dyskrecję i wysłuchanie.</p></article>
+  <article class="card"><h3>Nadzieja</h3><p>W centrum naszej działalności jest Jezus Chrystus i Dobra Nowina.</p></article>
+ </div>
+</section>
+<section id="admin" class="section">
+ <div class="heading"><small>Strefa prywatna</small><h2>Panel administratora</h2><p>Zaloguj się, aby zarządzać intencjami i treścią strony.</p></div>
+ <div class="card admin-panel" id="adminLogin">
+  <h3>Logowanie administratora</h3>
+  <label>Adres e-mail<input id="adminEmail" type="email" autocomplete="username" placeholder="Twój e-mail"></label>
+  <label>Hasło<input id="adminPassword" type="password" autocomplete="current-password" placeholder="Hasło do konta Supabase"></label>
+  <button class="btn" id="adminLoginBtn" type="button">Zaloguj się</button><div class="small" id="adminLoginStatus" role="status"></div>
+ </div>
+ <div id="adminWorkspace" style="display:none">
+  <div class="admin-row"><span class="tag">ZALOGOWANO</span><button class="btn pale" id="adminRefresh" type="button">Odśwież intencje</button><button class="btn pale" id="adminLogout" type="button">Wyloguj</button></div>
+  <div class="heading"><small>Moderacja</small><h2>Nadesłane intencje</h2><p>Intencje są prywatne. Publikuj je wyłącznie po zaznaczeniu zgody przez autora i po własnej weryfikacji.</p></div>
+  <div id="submissionsList" class="admin-panel"><p class="small">Ładowanie…</p></div>
+  <div class="heading"><small>Wygląd i treść</small><h2>Edytuj stronę</h2><p>Zmiany zapisują się w bazie i będą widoczne dla wszystkich odwiedzających.</p></div>
+  <form id="contentForm" class="card admin-panel">
+   <label>Nagłówek główny<input id="editHeroTitle" maxlength="120"></label>
+   <label>Opis na stronie głównej<textarea id="editHeroText" rows="3" maxlength="1000"></textarea></label>
+   <label>Treść cytatu biblijnego<textarea id="editVerseText" rows="3" maxlength="1000"></textarea></label>
+   <label>Oznaczenie cytatu (np. Mt 11,28)<input id="editVerseRef" maxlength="80"></label>
+   <label>Komunikat dla odwiedzających<input id="editAnnouncement" maxlength="250" placeholder="Zostaw puste, aby ukryć komunikat"></label>
+   <div class="admin-row"><button class="btn" id="saveContentBtn" type="submit">Zapisz zmiany na stronie</button><span class="small" id="contentStatus" role="status"></span></div>
+  </form>
+ </div>
+</section>
+</main>
+<footer><strong>✝ PRZYSTANEK BOŻY</strong><br>Nie jesteś sam. Ktoś modli się za Ciebie.<br><span>Nie jesteś sam. Ktoś modli się za Ciebie.</span><br><button class="btn pale" style="margin-top:12px" onclick="showPage('admin')">Panel administratora</button></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2">
+
+// Publicznie czytamy wyłącznie treści strony. Zmiany i moderacja wymagają konta administratora.
+const DEFAULT_CONTENT={id:1,hero_title:'Nie jesteś sam.\nPomódlmy się razem.',hero_text:'Każdy z nas niesie coś, czego inni nie widzą. Tutaj możesz zatrzymać się na chwilę, powierzyć Bogu swoje sprawy i pamiętać w modlitwie o drugim człowieku.',verse_text:'„Przyjdźcie do Mnie wszyscy, którzy utrudzeni i obciążeni jesteście, a Ja was pokrzepię”.',verse_ref:'Mt 11,28',announcement:''};
+function setText(id,value){const el=document.getElementById(id);if(el)el.textContent=value??'';}
+function renderSiteContent(c){
+ const title=(c.hero_title||DEFAULT_CONTENT.hero_title).replace(/\n/g,'\n');
+ setText('liveHeroTitle',title);setText('liveHeroText',c.hero_text||'');setText('liveVerseText',c.verse_text||'');setText('liveVerseRef',c.verse_ref||'');
+ const a=document.getElementById('liveAnnouncement');a.textContent=c.announcement||'';a.style.display=c.announcement?'block':'none';
+}
+async function loadPublicContent(){if(!db)return;const {data,error}=await db.from('site_content').select('*').eq('id',1).maybeSingle();if(!error&&data)renderSiteContent(data);}
+loadPublicContent();
+const loginBox=document.getElementById('adminLogin'),workspace=document.getElementById('adminWorkspace');
+function adminMessage(t){setText('adminLoginStatus',t)}
+function showAdminState(on){loginBox.style.display=on?'none':'grid';workspace.style.display=on?'block':'none';}
+async function verifyAdmin(){if(!db)return false;const {data:{user}}=await db.auth.getUser();if(!user)return false;const {data,error}=await db.from('admin_users').select('user_id').eq('user_id',user.id).maybeSingle();if(error||!data){await db.auth.signOut();return false;}return true;}
+async function refreshAdmin(){
+ const ok=await verifyAdmin();if(!ok){showAdminState(false);adminMessage('Zaloguj się kontem dodanym do listy administratorów w Supabase.');return;}
+ showAdminState(true);const list=document.getElementById('submissionsList');list.textContent='Pobieranie intencji…';
+ const {data,error}=await db.from('prayer_submissions').select('*').order('created_at',{ascending:false}).limit(100);
+ if(error){list.textContent='Nie udało się pobrać intencji: '+error.message;return;}
+ if(!data.length){list.textContent='Na razie nie ma żadnych zgłoszeń.';return;}
+ list.replaceChildren();
+ data.forEach(item=>{
+  const card=document.createElement('article');card.className='admin-item';
+  const head=document.createElement('div');head.className='admin-row';
+  const badge=document.createElement('span');badge.className='status-pill';badge.textContent=item.status;
+  const category=document.createElement('strong');category.textContent=item.category;
+  head.append(badge,category);card.append(head);
+  const author=document.createElement('p');author.className='small';author.textContent='Podpis: '+(item.sender_name||'Anonim')+' · '+new Date(item.created_at).toLocaleString('pl-PL');card.append(author);
+  const body=document.createElement('p');body.textContent=item.body;card.append(body);
+  const consent=document.createElement('p');consent.className='small';consent.textContent=item.allow_tiktok?'Zgoda na anonimową publikację: TAK'+(item.preferred_publish_date?' · Preferowana data: '+item.preferred_publish_date:''):'Zgoda na publikację: NIE — nie publikuj tej intencji.';card.append(consent);
+  const controls=document.createElement('div');controls.className='admin-row';
+  ['approved','rejected','published'].forEach(status=>{const b=document.createElement('button');b.type='button';b.className='btn pale';b.textContent=({approved:'Zatwierdź',rejected:'Odrzuć',published:'Oznacz jako opublikowaną'})[status];b.disabled=status==='published'&&!item.allow_tiktok;b.addEventListener('click',()=>updateSubmission(item.id,status));controls.append(b);});card.append(controls);list.append(card);
+ });
+ const {data:content}=await db.from('site_content').select('*').eq('id',1).maybeSingle();const c=content||DEFAULT_CONTENT;
+ document.getElementById('editHeroTitle').value=c.hero_title||'';document.getElementById('editHeroText').value=c.hero_text||'';document.getElementById('editVerseText').value=c.verse_text||'';document.getElementById('editVerseRef').value=c.verse_ref||'';document.getElementById('editAnnouncement').value=c.announcement||'';
+}
+async function updateSubmission(id,status){if(status==='published'){const {data,error}=await db.from('prayer_submissions').select('allow_tiktok').eq('id',id).single();if(error||!data?.allow_tiktok){alert('Brak zgody na publikację.');return;}}const {error}=await db.from('prayer_submissions').update({status}).eq('id',id);if(error){alert('Nie udało się zmienić statusu: '+error.message);return;}await refreshAdmin();}
+document.getElementById('adminLoginBtn').addEventListener('click',async()=>{if(!db){adminMessage('Brak połączenia z Supabase.');return;}const email=document.getElementById('adminEmail').value.trim(),password=document.getElementById('adminPassword').value;if(!email||!password){adminMessage('Wpisz e-mail i hasło.');return;}adminMessage('Logowanie…');const {error}=await db.auth.signInWithPassword({email,password});if(error){adminMessage('Logowanie nie powiodło się: '+error.message);return;}await refreshAdmin();});
+document.getElementById('adminRefresh').addEventListener('click',refreshAdmin);
+document.getElementById('adminLogout').addEventListener('click',async()=>{await db.auth.signOut();showAdminState(false);adminMessage('Wylogowano.');});
+document.getElementById('contentForm').addEventListener('submit',async e=>{e.preventDefault();const btn=document.getElementById('saveContentBtn'),status=document.getElementById('contentStatus');btn.disabled=true;status.textContent='Zapisywanie…';const payload={id:1,hero_title:document.getElementById('editHeroTitle').value.trim(),hero_text:document.getElementById('editHeroText').value.trim(),verse_text:document.getElementById('editVerseText').value.trim(),verse_ref:document.getElementById('editVerseRef').value.trim(),announcement:document.getElementById('editAnnouncement').value.trim(),updated_at:new Date().toISOString()};const {data,error}=await db.from('site_content').upsert(payload).select().single();btn.disabled=false;if(error){status.textContent='Błąd zapisu: '+error.message;return;}renderSiteContent(data);status.textContent='Zapisano. Zmiany są już widoczne na stronie.';});
+db?.auth.onAuthStateChange((_event,session)=>{if(!session)showAdminState(false);});
+
+</script>
+<script>
+/*
+  Po uruchomieniu SQL z pliku instrukcji tabela będzie przyjmować zgłoszenia.
+  Używamy klucza publishable (publicznego); nigdy nie umieszczaj tutaj service_role.
+*/
+const SUPABASE_URL = "https://svpnilpecddzjofcpycs.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_O6lsK3qz7Mm7z4mSDqjqHQ_hKgFat4A";
+const db = window.supabase ? window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY) : null;
+
+function showPage(id){
+ document.querySelectorAll('.section').forEach(s=>s.classList.toggle('active',s.id===id));
+ document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+
+const bodyField=document.getElementById('intentionBody');
+const consentField=document.getElementById('publishConsent');
+const dateWrap=document.getElementById('dateWrap');
+const dateField=document.getElementById('publishDate');
+const form=document.getElementById('intentionForm');
+const statusBox=document.getElementById('formStatus');
+const submitButton=document.getElementById('submitIntention');
+
+bodyField.addEventListener('input',()=>{
+ document.getElementById('charCount').textContent=bodyField.value.length+' / 700 znaków';
+});
+consentField.addEventListener('change',()=>{
+ dateWrap.style.display=consentField.checked?'block':'none';
+ if(!consentField.checked)dateField.value='';
+});
+const today=new Date();
+const localToday=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+dateField.min=localToday;
+
+form.addEventListener('submit',async(e)=>{
+ e.preventDefault();
+ statusBox.textContent='';
+ if(document.getElementById('website').value)return;
+ if(!db){
+  statusBox.textContent='Nie udało się uruchomić formularza. Odśwież stronę i spróbuj ponownie.';
+  return;
+ }
+ const body=bodyField.value.trim();
+ if(body.length<5||body.length>700){
+  statusBox.textContent='Treść intencji musi mieć od 5 do 700 znaków.';
+  return;
+ }
+ if(dateField.value&&!consentField.checked){
+  statusBox.textContent='Termin publikacji można wybrać tylko po wyrażeniu zgody na anonimową publikację.';
+  return;
+ }
+ const payload={
+  sender_name:document.getElementById('senderName').value.trim()||'Anonim',
+  category:document.getElementById('category').value,
+  body:body,
+  allow_tiktok:consentField.checked,
+  preferred_publish_date:consentField.checked&&dateField.value?dateField.value:null,
+  status:'pending'
+ };
+ submitButton.disabled=true;
+ submitButton.textContent='Wysyłanie…';
+ try{
+  const {error}=await db.from('prayer_submissions').insert(payload);
+  if(error)throw error;
+  form.reset();
+  dateWrap.style.display='none';
+  document.getElementById('charCount').textContent='0 / 700 znaków';
+  statusBox.textContent='Dziękujemy. Twoja intencja dotarła do Przystanku Bożego. Zostanie przeczytana przez administratora.';
+ }catch(err){
+  console.error(err);
+  statusBox.textContent='Nie udało się wysłać intencji. Sprawdź połączenie z internetem lub spróbuj ponownie później.';
+ }finally{
+  submitButton.disabled=false;
+  submitButton.textContent='Wyślij intencję';
+ }
+});
+
+
+// Publicznie czytamy wyłącznie treści strony. Zmiany i moderacja wymagają konta administratora.
+const DEFAULT_CONTENT={id:1,hero_title:'Nie jesteś sam.\nPomódlmy się razem.',hero_text:'Każdy z nas niesie coś, czego inni nie widzą. Tutaj możesz zatrzymać się na chwilę, powierzyć Bogu swoje sprawy i pamiętać w modlitwie o drugim człowieku.',verse_text:'„Przyjdźcie do Mnie wszyscy, którzy utrudzeni i obciążeni jesteście, a Ja was pokrzepię”.',verse_ref:'Mt 11,28',announcement:''};
+function setText(id,value){const el=document.getElementById(id);if(el)el.textContent=value??'';}
+function renderSiteContent(c){
+ const title=(c.hero_title||DEFAULT_CONTENT.hero_title).replace(/\n/g,'\n');
+ setText('liveHeroTitle',title);setText('liveHeroText',c.hero_text||'');setText('liveVerseText',c.verse_text||'');setText('liveVerseRef',c.verse_ref||'');
+ const a=document.getElementById('liveAnnouncement');a.textContent=c.announcement||'';a.style.display=c.announcement?'block':'none';
+}
+async function loadPublicContent(){if(!db)return;const {data,error}=await db.from('site_content').select('*').eq('id',1).maybeSingle();if(!error&&data)renderSiteContent(data);}
+loadPublicContent();
+const loginBox=document.getElementById('adminLogin'),workspace=document.getElementById('adminWorkspace');
+function adminMessage(t){setText('adminLoginStatus',t)}
+function showAdminState(on){loginBox.style.display=on?'none':'grid';workspace.style.display=on?'block':'none';}
+async function verifyAdmin(){if(!db)return false;const {data:{user}}=await db.auth.getUser();if(!user)return false;const {data,error}=await db.from('admin_users').select('user_id').eq('user_id',user.id).maybeSingle();if(error||!data){await db.auth.signOut();return false;}return true;}
+async function refreshAdmin(){
+ const ok=await verifyAdmin();if(!ok){showAdminState(false);adminMessage('Zaloguj się kontem dodanym do listy administratorów w Supabase.');return;}
+ showAdminState(true);const list=document.getElementById('submissionsList');list.textContent='Pobieranie intencji…';
+ const {data,error}=await db.from('prayer_submissions').select('*').order('created_at',{ascending:false}).limit(100);
+ if(error){list.textContent='Nie udało się pobrać intencji: '+error.message;return;}
+ if(!data.length){list.textContent='Na razie nie ma żadnych zgłoszeń.';return;}
+ list.replaceChildren();
+ data.forEach(item=>{
+  const card=document.createElement('article');card.className='admin-item';
+  const head=document.createElement('div');head.className='admin-row';
+  const badge=document.createElement('span');badge.className='status-pill';badge.textContent=item.status;
+  const category=document.createElement('strong');category.textContent=item.category;
+  head.append(badge,category);card.append(head);
+  const author=document.createElement('p');author.className='small';author.textContent='Podpis: '+(item.sender_name||'Anonim')+' · '+new Date(item.created_at).toLocaleString('pl-PL');card.append(author);
+  const body=document.createElement('p');body.textContent=item.body;card.append(body);
+  const consent=document.createElement('p');consent.className='small';consent.textContent=item.allow_tiktok?'Zgoda na anonimową publikację: TAK'+(item.preferred_publish_date?' · Preferowana data: '+item.preferred_publish_date:''):'Zgoda na publikację: NIE — nie publikuj tej intencji.';card.append(consent);
+  const controls=document.createElement('div');controls.className='admin-row';
+  ['approved','rejected','published'].forEach(status=>{const b=document.createElement('button');b.type='button';b.className='btn pale';b.textContent=({approved:'Zatwierdź',rejected:'Odrzuć',published:'Oznacz jako opublikowaną'})[status];b.disabled=status==='published'&&!item.allow_tiktok;b.addEventListener('click',()=>updateSubmission(item.id,status));controls.append(b);});card.append(controls);list.append(card);
+ });
+ const {data:content}=await db.from('site_content').select('*').eq('id',1).maybeSingle();const c=content||DEFAULT_CONTENT;
+ document.getElementById('editHeroTitle').value=c.hero_title||'';document.getElementById('editHeroText').value=c.hero_text||'';document.getElementById('editVerseText').value=c.verse_text||'';document.getElementById('editVerseRef').value=c.verse_ref||'';document.getElementById('editAnnouncement').value=c.announcement||'';
+}
+async function updateSubmission(id,status){if(status==='published'){const {data,error}=await db.from('prayer_submissions').select('allow_tiktok').eq('id',id).single();if(error||!data?.allow_tiktok){alert('Brak zgody na publikację.');return;}}const {error}=await db.from('prayer_submissions').update({status}).eq('id',id);if(error){alert('Nie udało się zmienić statusu: '+error.message);return;}await refreshAdmin();}
+document.getElementById('adminLoginBtn').addEventListener('click',async()=>{if(!db){adminMessage('Brak połączenia z Supabase.');return;}const email=document.getElementById('adminEmail').value.trim(),password=document.getElementById('adminPassword').value;if(!email||!password){adminMessage('Wpisz e-mail i hasło.');return;}adminMessage('Logowanie…');const {error}=await db.auth.signInWithPassword({email,password});if(error){adminMessage('Logowanie nie powiodło się: '+error.message);return;}await refreshAdmin();});
+document.getElementById('adminRefresh').addEventListener('click',refreshAdmin);
+document.getElementById('adminLogout').addEventListener('click',async()=>{await db.auth.signOut();showAdminState(false);adminMessage('Wylogowano.');});
+document.getElementById('contentForm').addEventListener('submit',async e=>{e.preventDefault();const btn=document.getElementById('saveContentBtn'),status=document.getElementById('contentStatus');btn.disabled=true;status.textContent='Zapisywanie…';const payload={id:1,hero_title:document.getElementById('editHeroTitle').value.trim(),hero_text:document.getElementById('editHeroText').value.trim(),verse_text:document.getElementById('editVerseText').value.trim(),verse_ref:document.getElementById('editVerseRef').value.trim(),announcement:document.getElementById('editAnnouncement').value.trim(),updated_at:new Date().toISOString()};const {data,error}=await db.from('site_content').upsert(payload).select().single();btn.disabled=false;if(error){status.textContent='Błąd zapisu: '+error.message;return;}renderSiteContent(data);status.textContent='Zapisano. Zmiany są już widoczne na stronie.';});
+db?.auth.onAuthStateChange((_event,session)=>{if(!session)showAdminState(false);});
+
+</script>
+</body>
+</html>
